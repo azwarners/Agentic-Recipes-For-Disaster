@@ -3,6 +3,17 @@ Failed to create stream fd: Operation not permitted
 Failed to create stream fd: Operation not permitted
 # Agentic Recipes for Disaster
 
+## Architecture snapshot — 2026-12-06
+
+Portable reusable agent capabilities: skills, and planned persona definitions and transport-independent tool registry. Agents are identities/configurations, not fixed model names; runtimes enforce authorization.
+
+**Current state:** Skill collection exists, including architecture, bounded implementation, issue classification and work-queue planning (#5, #6, #11, #12). Core/CLI/persona and MCP adapters are planned.
+
+**Direction:** Establish transport-independent core, CLI and PERSONA.md catalog (#10); expose optional MCP adapter (#8) and authorized Redless delegation (#9); add reusable Git skill (#7). Keep human review of skill improvements.
+
+See [ROADMAP.md](ROADMAP.md) and [GitHub Issues](https://github.com/azwarners/Agentic-Recipes-For-Disaster/issues). The snapshot distinguishes current capabilities from plans; it is not a release or deployment verification.
+
+
 A collection of focused agent skills, each documented by a `SKILL.md` file. Skills are grouped by domain for navigation and can include supporting scripts, references, and assets when needed. Compatible agent runtimes should discover skills by their declared name, description, and path; they should not limit discovery to the category matching the current task.
 
 ## Repository layout
